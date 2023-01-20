@@ -22,3 +22,5 @@ Actual result: content of actual result
 Environment: info about device, software, software version, browser and version of it.
 
 Link on requirements and link on testing app.
+
+Screenshots and screencast.
