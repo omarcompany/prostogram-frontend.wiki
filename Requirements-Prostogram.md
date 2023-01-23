@@ -8,7 +8,7 @@ This is the link on  google disk with information of functionality requirements 
 № | Authorization page |  
 -- | -- | --
 1 | Field email | Checking validation in database
-2 | Field пароль | Checking validation in database
+2 | Field password | Checking validation in database
 3 | Button prostogram | Is active, refreshing current page when you click
 4 | Button Sign Up | Is active, switching into registration page
 5 | Button Sign In | Is active after filling all required fields, after clicking on button in active form, switching implemented to the main page of account
